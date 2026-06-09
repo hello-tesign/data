@@ -1,0 +1,38 @@
+{
+  "title": "Public APIs Explorer",
+  "_help": "groups = 좌측 트리의 대분류(순서대로 표시). sources 의 group 값으로 소속을 지정. columns 는 이름(링크) 셀 다음 표 컬럼을 순서대로 매핑(키: desc, auth, https, cors, call). 소스를 추가하면 자동 확장됩니다.",
+  "groups": [
+    { "id": "overseas", "label": "해외 데이터" },
+    { "id": "domestic", "label": "국내 데이터" },
+    { "id": "special",  "label": "특별 데이터" }
+  ],
+  "sources": [
+    {
+      "id": "global",
+      "group": "overseas",
+      "label": "🌐 Global (public-apis)",
+      "git_url": "https://github.com/public-apis/public-apis.git",
+      "branch": "master",
+      "file": "README.md",
+      "columns": ["desc", "auth", "https", "cors"]
+    },
+    {
+      "id": "korea",
+      "group": "domestic",
+      "label": "🇰🇷 한국 (public-apis-4Kr)",
+      "git_url": "https://github.com/yybmion/public-apis-4Kr.git",
+      "branch": "main",
+      "file": "README.md",
+      "columns": ["desc", "auth"]
+    },
+    {
+      "id": "korea-global",
+      "group": "special",
+      "label": "🌏 글로벌 번역 (public-apis-4Kr)",
+      "git_url": "https://github.com/yybmion/public-apis-4Kr.git",
+      "branch": "main",
+      "file": "GLOBAL_PUBLIC_APIS_KR.md",
+      "columns": ["desc", "call"]
+    }
+  ]
+}
